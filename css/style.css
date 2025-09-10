@@ -1,0 +1,314 @@
+header {
+    background-color: #ea0b8a;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    position: relative;
+    left: 20%;
+}
+li {
+    color: #fff;
+    font-weight: bold;
+}
+div.iconos {
+    position: relative;
+    right: 2%;
+    gap: 15px;
+    display: flex;
+    width: 60px;
+    height: 30px;
+}
+div.logo {
+    background-color: #ea0b8a;
+    width: 100px;
+    height: 130px;
+    position: absolute;
+    top: 20%;
+    margin-top: -150px;
+    left: 10%;
+    margin-left: -100px;
+    box-shadow: #222 0px 0px 10px;
+}
+img{
+    width: 100%;
+}
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.5;
+}
+div.cuadrogris{
+    background-color: #5a5a5a;
+    width: 100%;
+    height: 10%;
+    margin-top: 3%;
+}
+div.productos{
+    width: 70%;
+    position: relative;
+    left: 15%;
+}
+
+
+/* Fondo general de la página */
+body {
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor principal entre header y footer */
+.main-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* espacio entre filas */
+}
+
+/* Filas */
+.row {
+  display: flex;
+  gap: 0.5rem; /* espacio entre cajas dentro de la fila */
+}
+
+/* Cajas grandes, para las filas grandes */
+.row.big {
+  height: 200px;
+}
+
+/* La última fila gris grande, opcional un poco más alta */
+.row.big.bottom {
+  height: 220px;
+}
+
+/* Fondo gris */
+.gray {
+  background-color: #ccc; /* gris claro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Fondo rosado */
+.pink {
+  background-color: #f4c2c2; /* rosado suave */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* En la segunda fila columnas pequeñas y grandes */
+.second-row {
+  gap: 0.5rem;
+  height: 180px;
+}
+
+/* Columnas grises pequeñas */
+.second-row .gray.column {
+  flex: 1 1 0;
+}
+
+/* Columna rosada más grande central */
+.second-row .pink.large {
+  flex: 2 1 0;
+}
+
+/* Columnas grises pequeñas al final más pequeñas */
+.second-row .gray.small {
+  flex: 0.7 1 0;
+}
+
+/* Tercera fila con 3 cajas */
+.third-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 0.5rem; /* espacio horizontal entre columnas */
+  row-gap: 0.5rem;
+}
+
+/* Cada caja con fondo rosado */
+.third-row .box {
+  background-color: #f4c2c2; /* rosado */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+}
+
+/* Imágenes logos: Sin deformar, centradas, máximo tamaño dentro de caja */
+img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Para el logo dentro de filas grandes */
+.row.big img {
+  max-height: 90%;
+  max-width: 90%;
+}
+
+/* Para logos dentro de las columnas */
+.second-row img,
+.third-row img {
+  max-height: 80%;
+  max-width: 80%;
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #fff;
+    color: #3a3a3a;
+    font-size: 12px;
+    padding: 25px 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    border-top: 1px solid #ddd;
+    font-weight: 300;
+}
+
+footer strong {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 13px;
+    color: #222;
+}
+
+footer a {
+    font-size: 11px;
+    color: #444;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer .subscribe-footer input[type="email"] {
+    font-size: 11px;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 150px;
+    background-color: #f9dedf;
+    color: #5a5a5a;
+}
+
+footer .subscribe-footer {
+    padding-top: 20px;
+}
+
+footer .subscribe-footer svg {
+    vertical-align: middle;
+    margin-left: 8px;
+    width: 12px;
+    height: 12px;
+    fill: #c8007c;
+}
+
+footer .social-icons-footer {
+    margin-top: 5px;
+}
+
+footer .social-icons-footer a {
+    margin-right: 10px;
+    font-size: 15px;
+    color: #e0007e;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-around;
+        margin-top: 10px;
+    }
+
+    .search-container {
+        max-width: 100%;
+        margin: 10px 0;
+    }
+
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .social-bar {
+        top: 90px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        font-size: 10px;
+        padding: 15px 10px;
+    }
+}
+input[type="search"] {
+    padding: 12px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 25px;
+    background-color: #f07ba5;
+    position: relative;
+    right: -28%;
+    
+}
+
+div.accesibilidad {
+    position: relative;
+    left: 95%;
+    top: 20px;
+    width: 40px;
+    height: 40px;
+}
+h1 {
+    text-align: center;
+    margin-top: 2%;
+    color: #000000;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.lupa {
+    position: relative;
+    right: 289px;
+
+}
+div.redes {
+    margin-top: 20px;
+    position: absolute;
+    left: 98.5%;
+    width: 25px;
+    
+}
+p.text1 {
+    position: relative;
+    left: 12%;
+    top: 20px;
+    font-size: 12px;
+    color: #555;
+}
